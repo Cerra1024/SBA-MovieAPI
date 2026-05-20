@@ -19,6 +19,8 @@ const searchMovies = async (req, res) => {
 
     res.json(response.data);
   } catch (error) {
+    console.error('Search error:', error.message);
+
     res.status(500).json({
       error: 'Failed to fetch movies',
     });
@@ -38,6 +40,8 @@ const getMovieDetails = async (req, res) => {
 
     res.json(response.data);
   } catch (error) {
+    console.error('Details error:', error.message);
+
     res.status(500).json({
       error: 'Failed to fetch movie details',
     });
